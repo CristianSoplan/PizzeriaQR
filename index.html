@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pizzería en Charata, Chaco. Pedí pizzas artesanales, promociones y delivery por WhatsApp.">
+    <title>La Pizzería | Charata, Chaco</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo">
+                <span class="logo-icon">🍕</span>
+                <span>LA <strong>PIZZERÍA</strong></span>
+            </a>
+
+            <nav class="nav">
+                <a href="#inicio">Inicio</a>
+                <a href="#menu">Menú</a>
+                <a href="#promos">Promociones</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+
+            <a href="#menu" class="btn btn-primary nav-btn">Hacer pedido</a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+            <span class="hero-label">🍕 HECHO CON PASIÓN</span>
+
+            <h1>EL SABOR QUE<br>
+                <span>TE HACE VOLVER</span>
+            </h1>
+
+            <p>
+                Pizzas irresistibles, ingredientes frescos y ese sabor
+                que convierte cualquier noche en un momento especial.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Ver nuestro menú</a>
+                <a href="https://wa.me/549XXXXXXXXXX" class="btn btn-outline" target="_blank">
+                    Pedir por WhatsApp
+                </a>
+            </div>
+
+            <div class="hero-info">
+                <span>📍 Charata, Chaco</span>
+                <span>🔥 Preparadas al momento</span>
+                <span>🛵 Delivery</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRESENTACION -->
+    <section class="welcome section">
+        <div class="container welcome-grid">
+            <div class="welcome-text">
+                <span class="section-tag">NUESTRO SABOR</span>
+                <h2>Una buena pizza.<br>Una buena noche.</h2>
+
+                <p>
+                    Nos encanta compartir buenos momentos a través de la comida.
+                    Preparamos pizzas con sabores únicos, buena calidad
+                    y mucho amor por lo que hacemos.
+                </p>
+
+                <a href="#menu" class="btn btn-primary">Descubrir el menú</a>
+            </div>
+
+            <div class="welcome-image">
+                <img src="https://images.unsplash.com/photo-1579751626657-72bc170b8d49?auto=format&fit=crop&w=900&q=85"
+                     alt="Pizza artesanal recién preparada">
+                <div class="image-badge">
+                    <span>🍕</span>
+                    <strong>Mucho sabor</strong>
+                    <small>En cada porción</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu-section section" id="menu">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-tag">NUESTRA CARTA</span>
+                <h2>Elegí tu favorita</h2>
+                <p>Las pizzas que hacen que siempre quieras una porción más.</p>
+            </div>
+
+            <div class="menu-grid">
+
+                <!-- PIZZA 1 -->
+                <article class="pizza-card">
+                    <div class="pizza-image">
+                        <img src="https://images.unsplash.com/photo-1579751626657-72bc170b8d49?auto=format&fit=crop&w=800&q=85"
+                             alt="Pizza muzzarella">
+                        <span class="pizza-badge">CLÁSICA</span>
+                    </div>
+                    <div class="pizza-info">
+                        <h3>Muzzarella</h3>
+                        <p>Salsa de tomate, mozzarella y aceitunas.</p>
+                        <div class="pizza-footer">
+                            <strong class="price">$8.000</strong>
+                            <button class="btn-order" onclick="agregarPedido('Pizza Muzzarella', 8000)">
+                                + Pedir
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PIZZA 2 -->
+                <article class="pizza-card">
+                    <div class="pizza-image">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=85"
+                             alt="Pizza especial">
+                        <span class="pizza-badge">FAVORITA</span>
+                    </div>
+                    <div class="pizza-info">
+                        <h3>Especial</h3>
+                        <p>Jamón, mozzarella, tomate y aceitunas.</p>
+                        <div class="pizza-footer">
+                            <strong class="price">$10.000</strong>
+                            <button class="btn-order" onclick="agregarPedido('Pizza Especial', 10000)">
+                                + Pedir
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PIZZA 3 -->
+                <article class="pizza-card">
+                    <div class="pizza-image">
+                        <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=800&q=85"
+                             alt="Pizza pepperoni">
+                        <span class="pizza-badge">PICANTE</span>
+                    </div>
+                    <div class="pizza-info">
+                        <h3>Pepperoni</h3>
+                        <p>Queso mozzarella y pepperoni con intenso sabor.</p>
+                        <div class="pizza-footer">
+                            <strong class="price">$11.000</strong>
+                            <button class="btn-order" onclick="agregarPedido('Pizza Pepperoni', 11000)">
+                                + Pedir
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PIZZA 4 -->
+                <article class="pizza-card">
+                    <div class="pizza-image">
+                        <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=800&q=85"
+                             alt="Pizza cuatro quesos">
+                    </div>
+                    <div class="pizza-info">
+                        <h3>Cuatro Quesos</h3>
+                        <p>Una combinación cremosa de quesos seleccionados.</p>
+                        <div class="pizza-footer">
+                            <strong class="price">$12.000</strong>
+                            <button class="btn-order" onclick="agregarPedido('Pizza Cuatro Quesos', 12000)">
+                                + Pedir
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PIZZA 5 -->
+                <article class="pizza-card">
+                    <div class="pizza-image">
+                        <img src="https://images.unsplash.com/photo-1604382355076-af4b0eb60143?auto=format&fit=crop&w=800&q=85"
+                             alt="Pizza con vegetales">
+                    </div>
+                    <div class="pizza-info">
+                        <h3>Vegetariana</h3>
+                        <p>Tomate, mozzarella, morrones, cebolla y vegetales.</p>
+                        <div class="pizza-footer">
+                            <strong class="price">$10.500</strong>
+                            <button class="btn-order" onclick="agregarPedido('Pizza Vegetariana', 10500)">
+                                + Pedir
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PIZZA 6 -->
+                <article class="pizza-card">
+                    <div class="pizza-image">
+                        <img src="https://images.unsplash.com/photo-1548369937-47519962c11a?auto=format&fit=crop&w=800&q=85"
+                             alt="Pizza napolitana">
+                    </div>
+                    <div class="pizza-info">
+                        <h3>Napolitana</h3>
+                        <p>Mozzarella, tomate fresco, ajo y orégano.</p>
+                        <div class="pizza-footer">
+                            <strong class="price">$10.000</strong>
+                            <button class="btn-order" onclick="agregarPedido('Pizza Napolitana', 10000)">
+                                + Pedir
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMOCIONES -->
+    <section class="promo-section section" id="promos">
+        <div class="container promo-box">
+            <div class="promo-content">
+                <span class="section-tag">🔥 PARA COMPARTIR</span>
+                <h2>La noche pide<br>una pizza.</h2>
+                <p>Elegí tus sabores favoritos, armá tu pedido y disfrutá.</p>
+                <a href="#menu" class="btn btn-primary">Elegir pizzas</a>
+            </div>
+            <div class="promo-image">
+                <img src="https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?auto=format&fit=crop&w=900&q=85"
+                     alt="Pizza para compartir">
+            </div>
+        </div>
+    </section>
+
+    <!-- PEDIDOS -->
+    <section class="order-section section">
+        <div class="container order-box">
+            <div class="order-icon">🛵</div>
+            <h2>¿Ya tenés hambre?</h2>
+            <p>Armá tu pedido y mandalo directo por WhatsApp.</p>
+
+            <div id="carrito">
+                <p id="carrito-texto">Todavía no agregaste pizzas.</p>
+            </div>
+
+            <button class="btn btn-primary" onclick="enviarPedido()">
+                Enviar pedido por WhatsApp
+            </button>
+        </div>
+    </section>
+
+    <!-- UBICACION -->
+    <section class="location-section section" id="contacto">
+        <div class="container location-grid">
+            <div class="location-text">
+                <span class="section-tag">ENCONTRANOS</span>
+                <h2>Estamos en<br>Charata, Chaco.</h2>
+                <p>Acercate a disfrutar o pedí desde la comodidad de tu casa.</p>
+
+                <a class="btn btn-primary"
+                   href="https://www.google.com/maps/search/?api=1&query=Pizzeria+Charata+Chaco"
+                   target="_blank">
+                    📍 Abrir Google Maps
+                </a>
+
+                <a class="btn btn-outline-dark"
+                   href="https://www.google.com/maps/search/?api=1&query=Pizzeria+Charata+Chaco"
+                   target="_blank">
+                    Compartir ubicación
+                </a>
+            </div>
+
+            <div class="map-box">
+                <iframe
+                    src="https://maps.google.com/maps?q=Charata%20Chaco%20Argentina&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                    width="100%"
+                    height="350"
+                    style="border:0;"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2>🍕 LA PIZZERÍA</h2>
+                <p>El sabor que te hace volver.</p>
+                <small>Charata · Chaco · Argentina</small>
+            </div>
+
+            <div class="footer-social">
+                <h3>Seguinos</h3>
+                <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+                <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+                <a href="https://wa.me/549XXXXXXXXXX" target="_blank">WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 La Pizzería | Todos los derechos reservados.</p>
+            <p>Web diseñada para disfrutar.</p>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOTANTE -->
+    <a class="whatsapp-float" href="https://wa.me/549XXXXXXXXXX" target="_blank" aria-label="WhatsApp">
+        <span>☏</span>
+    </a>
+
+    <script>
+        const carrito = [];
+
+        function agregarPedido(nombre, precio) {
+            carrito.push({ nombre, precio });
+            actualizarCarrito();
+        }
+
+        function quitarPedido(index) {
+            carrito.splice(index, 1);
+            actualizarCarrito();
+        }
+
+        function actualizarCarrito() {
+            const contenedor = document.getElementById("carrito");
+            const texto = document.getElementById("carrito-texto");
+
+            if (carrito.length === 0) {
+                contenedor.innerHTML = '<p id="carrito-texto">Todavía no agregaste pizzas.</p>';
+                return;
+            }
+
+            let total = 0;
+            let html = '<div class="cart-items">';
+
+            carrito.forEach((item, index) => {
+                total += item.precio;
+
+                html += `
+                    <div class="cart-item">
+                        <span>${item.nombre}</span>
+                        <strong>$${item.precio.toLocaleString("es-AR")}</strong>
+                        <button onclick="quitarPedido(${index})" aria-label="Eliminar pedido">✕</button>
+                    </div>
+                `;
+            });
+
+            html += `</div>
+                <div class="cart-total">
+                    <span>Total del pedido</span>
+                    <strong>$${total.toLocaleString("es-AR")}</strong>
+                </div>`;
+
+            contenedor.innerHTML = html;
+        }
+
+        function enviarPedido() {
+            if (carrito.length === 0) {
+                alert("Primero agregá alguna pizza al pedido 🍕");
+                return;
+            }
+
+            const telefono = "549XXXXXXXXXX";
+
+            let mensaje = "🍕 *PEDIDO DE PIZZERÍA*%0A%0A";
+
+            let total = 0;
+
+            carrito.forEach(item => {
+                mensaje += `• ${item.nombre} - $${item.precio.toLocaleString("es-AR")}%0A`;
+                total += item.precio;
+            });
+
+            mensaje += `%0A*TOTAL: $${total.toLocaleString("es-AR")}*`;
+            mensaje += "%0A%0AHola, quiero realizar este pedido.";
+
+            const url = `https://wa.me/${telefono}?text=${mensaje}`;
+
+            window.open(url, "_blank");
+        }
+    </script>
+
+</body>
+</html>
